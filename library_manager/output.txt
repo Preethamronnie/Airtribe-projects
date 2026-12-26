@@ -1,0 +1,22 @@
+Borrowing and returning
+Alice borrowed 'Python 101'.
+Could not borrow: 'Python 101' is already borrowed.
+Bob borrowed 'Tech Monthly'.
+Could not borrow: Bob has reached the borrowing limit (1).
+Alice's borrowed titles: ['Python 101']
+Bob's borrowed titles: ['Tech Monthly']
+Could not return: Bob has not borrowed 'Python 101'.
+
+Late fees for 3 days
+Book: Python 101 by A. Rao (ID 1) -> Rs 6
+Magazine: Tech Monthly, issue 12 (ID 2) -> Rs 3
+DVD: Ocean Life, 95 minutes (ID 3) -> Rs 15
+Total items created: 3
+
+Checking availability
+Direct access to __available raised AttributeError.
+Book available before return: False
+Alice returned 'Python 101'. Late fee: Rs 6.
+Bob returned 'Tech Monthly'. Late fee: Rs 0.
+Book available after return: True
+Alice's borrowed titles after return: []
